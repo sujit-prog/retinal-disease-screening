@@ -6,7 +6,7 @@ The system uses transfer learning with deep convolutional neural networks in Ten
 
 ## Setup
 
-1. Ensure Python 3.10, 3.11, or 3.12 is installed.
+1. Ensure Python 3.10 or 3.11 is installed.
 2. Create and activate a virtual environment:
    ```bash
    python -m venv .venv
@@ -64,6 +64,18 @@ python -m src.evaluation.plots --plot f1_compare --run_names baseline weighted f
 python -m src.evaluation.plots --plot rp_spread --run_name kfold_weighted
 python -m src.evaluation.plots --plot distribution
 ```
+
+## Demo page
+
+Start the interactive screening demo with:
+
+```
+.venv\Scripts\python.exe -m streamlit run app/streamlit_app.py
+```
+
+The app requires `outputs/models/weighted_os3.keras` to be present (this file is not stored in git; copy it from the trained model outputs).
+
+This page is a screening aid for research purposes and is not a clinical diagnosis tool.
 
 ## Module Ownership
 
